@@ -1,0 +1,215 @@
+record_index,hardware_job_id,campaign_phase,schedule_id,processor,calibration_set_id,record_role,pack_way,physical_pubs,physical_shots,logical_samples,execution_seconds,billed_seconds,confirmed_credits,notes
+1,01a21290-1629-770c-8ef8-31d236aa21c2,v4.2_Stage0,S0-E1,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,1,2048,2048,0.2408,1.00,0.75,operational_smoke_benchmark
+2,01a21297-18b8-71a9-b93d-a2087a520a4f,v4.2_Stage0,S0-G1,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,1,2048,2048,0.8046,1.00,0.50,operational_smoke_benchmark
+3,01a21297-3595-7163-856b-37721974096b,v4.2_Stage0,S0-E2,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,4,8192,8192,2.8830,4.00,3.00,operational_smoke_benchmark
+4,01a21297-96ff-7128-8693-3ed47207dcfd,v4.2_Stage0,S0-G2,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,4,8192,8192,2.7540,3.00,1.50,operational_smoke_benchmark
+5,01a21299-a998-765a-8e97-ed038a560a1c,v4.2_Stage0,S0-E3-ProbeMin,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,4,2048,2048,0.2431,1.00,0.75,hardware_probe_calibration
+6,01a2129a-2f8a-71cd-b943-684cae50dcb1,v4.2_Stage0,S0-G3-ProbeMin,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,4,2048,2048,0.7916,1.00,0.50,hardware_probe_calibration
+7,01a2129a-6a34-74f7-9e98-9f046fdf54d4,v4.2_Stage0,S0-E4-PackFit,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,5,2,4096,20480,1.0782,2.00,1.50,operational_smoke_benchmark
+8,01a2169c-7482-7390-b8e9-0567b522c8cb,v4.2_Stage1,S1-J01,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.9388,5.00,2.50,W1_star_11q (ABDC)
+9,01a2169c-9d2b-721c-895b-759bff388826,v4.2_Stage1,S1-J02,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8823,4.00,2.00,W2_dense_qft_8q (BCAD)
+10,01a2169c-c6ce-7314-83fa-b791d87c7d84,v4.2_Stage1,S1-J03,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8705,3.00,1.50,W3_qaoa_maxcut_12q (CDBA)
+11,01a2169c-f6a8-75b1-af44-78a7d795edc3,v4.2_Stage1,S1-J04,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.0114,5.00,3.75,W1_star_11q (ABDC)
+12,01a2169d-1f86-7237-9255-b536d2f34e4d,v4.2_Stage1,S1-J05,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.7519,5.00,3.75,W2_dense_qft_8q (BCAD)
+13,01a2169d-5b8b-75a2-836a-63b905f53ec1,v4.2_Stage1,S1-J06,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.0807,5.00,3.75,W3_qaoa_maxcut_12q (CDBA)
+14,01a2169d-8b70-75c9-aa41-ae0bf629c9cf,v4.2_Stage1,S1-J07,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7846,3.00,1.50,W1_star_11q (CDBA)
+15,01a2169d-b404-7104-ae91-3ec3d38e4389,v4.2_Stage1,S1-J08,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8534,3.00,1.50,W2_dense_qft_8q (DACB)
+16,01a2169d-dc93-746b-a57e-e95abcacd9d2,v4.2_Stage1,S1-J09,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8738,3.00,1.50,W3_qaoa_maxcut_12q (ABDC)
+17,01a2169e-0d68-707a-8898-21ced27dd698,v4.2_Stage1,S1-J10,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.1019,5.00,3.75,W1_star_11q (CDBA)
+18,01a2169e-48f8-759b-a595-fb7f47868929,v4.2_Stage1,S1-J11,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.1554,5.00,3.75,W2_dense_qft_8q (DACB)
+19,01a2169e-7337-7366-a6bd-d7edabe43495,v4.2_Stage1,S1-J12,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.3468,5.00,3.75,W3_qaoa_maxcut_12q (ABDC)
+20,01a2169e-a4f7-7442-b5e8-1cd2589ea9f6,v4.2_Stage1,S1-J13,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7740,3.00,1.50,W1_star_11q (BCAD)
+21,01a2169e-cec3-70f3-8ea5-f0792b3c7902,v4.2_Stage1,S1-J14,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8569,3.00,1.50,W2_dense_qft_8q (ABDC)
+22,01a2169e-f7ac-72fb-8e09-1f1a70170001,v4.2_Stage1,S1-J15,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8260,3.00,1.50,W3_qaoa_maxcut_12q (DACB)
+23,01a2169f-2bc4-7257-8ba5-1efba877255c,v4.2_Stage1,S1-J16,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.1152,5.00,3.75,W1_star_11q (BCAD)
+24,01a2169f-55be-7191-9eba-b0cabad6aa5b,v4.2_Stage1,S1-J17,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.0568,5.00,3.75,W2_dense_qft_8q (ABDC)
+25,01a2169f-9253-71ee-8e23-94d4f8d12e8d,v4.2_Stage1,S1-J18,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.3169,5.00,3.75,W3_qaoa_maxcut_12q (DACB)
+26,01a2169f-c459-73c5-8cd2-d391d47c5dd5,v4.2_Stage1,S1-J19,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7552,3.00,1.50,W1_star_11q (DACB)
+27,01a2169f-eeff-7498-acc4-4cde436c3046,v4.2_Stage1,S1-J20,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8862,4.00,2.00,W2_dense_qft_8q (CDBA)
+28,01a216a0-187d-7745-9bfb-13c4640361d1,v4.2_Stage1,S1-J21,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8957,4.00,2.00,W3_qaoa_maxcut_12q (BCAD)
+29,01a216a0-4948-716d-a43b-2dfd39fad655,v4.2_Stage1,S1-J22,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.0824,5.00,3.75,W1_star_11q (DACB)
+30,01a216a0-714b-750b-b2d3-8539eef5f9b4,v4.2_Stage1,S1-J23,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.1812,5.00,3.75,W2_dense_qft_8q (CDBA)
+31,01a216a0-9aae-730f-9fc9-cb5d3a8599c0,v4.2_Stage1,S1-J24,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,4,8192,8192,4.4095,5.00,3.75,W3_qaoa_maxcut_12q (BCAD)
+32,01a21492-e68c-752f-937a-65eb379aff5a,v4.2_Stage2_W1,S2-W1-J01_cancelled,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,auxiliary,1,0,0,0,0.0000,0.00,0.00,Cancelled WAITING at 0.00 cr before reservation window
+33,01a215bc-627e-75c6-b915-5313ea24ce8c,v4.2_Stage2_W1,S2-W1-J01,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,8,16384,16384,5.5693,6.00,4.50,S2_quartet_6q prometheus unpacked_1way
+34,01a215bc-bbd0-71eb-9f1e-81400b769d11,v4.2_Stage2_W1,S2-W1-J02,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,4,2,4096,16384,0.2147,1.00,0.75,S2_quartet_6q prometheus packed_4way
+35,01a215bd-39a2-7143-946b-d968bd214267,v4.2_Stage2_W1,S2-W1-J03,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,4,2,4096,16384,0.2447,1.00,0.75,S2_quartet_6q sabre_o3 packed_4way
+36,01a215bd-b27e-7293-b2ad-35ce799e3db6,v4.2_Stage2_W1,S2-W1-J04,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,8,16384,16384,0.3698,1.00,0.75,S2_quartet_6q sabre_o3 unpacked_1way
+37,01a215be-51cb-7346-b051-7b9b501fb62a,v4.2_Stage2_W1,S2-W1-J05,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,8,16384,16384,7.0894,8.00,6.00,S2_quartet_6q iqm_native unpacked_1way
+38,01a215be-93fe-700f-b285-17366aef249b,v4.2_Stage2_W1,S2-W1-J06,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,4,2,4096,16384,0.4600,2.00,1.50,S2_quartet_6q iqm_native packed_4way
+39,01a215be-f5e2-7151-b2b0-67659d7db9f9,v4.2_Stage2_W1,S2-W1-J07,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,4,2,4096,16384,0.2103,1.00,0.75,S2_quartet_6q qiskit_vf2_o3 packed_4way
+40,01a215bf-8623-726f-b822-fc1c755855c9,v4.2_Stage2_W1,S2-W1-J08,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,8,16384,16384,4.3005,5.00,3.75,S2_quartet_6q qiskit_vf2_o3 unpacked_1way
+41,01a215c0-0ef1-754d-87d0-c2210f4706c0,v4.2_Stage2_W1,S2-W1-J09,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,4,2,4096,16384,0.2614,1.00,0.75,S2_quartet_8q prometheus packed_4way
+42,01a215c0-a7bc-71d7-a5cd-9afe070b8830,v4.2_Stage2_W1,S2-W1-J10,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,8,16384,16384,0.4139,1.00,0.75,S2_quartet_8q prometheus unpacked_1way
+43,01a215c1-3495-74f9-a0a2-4b431fcfa654,v4.2_Stage2_W1,S2-W1-J11,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,8,16384,16384,5.6508,6.00,4.50,S2_quartet_8q sabre_o3 unpacked_1way
+44,01a215c1-d8d8-70ba-afc6-77e55da32c5b,v4.2_Stage2_W1,S2-W1-J12,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,4,2,4096,16384,3.2808,4.00,3.00,S2_quartet_8q sabre_o3 packed_4way
+45,01a215c2-8520-74ff-917f-21106edbaa18,v4.2_Stage2_W1,S2-W1-J13,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,4,2,4096,16384,0.2362,1.00,0.75,S2_quartet_8q iqm_native packed_4way
+46,01a215c3-5f20-7731-b7b7-37b56cdb4240,v4.2_Stage2_W1,S2-W1-J14,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,8,16384,16384,2.5628,3.00,2.25,S2_quartet_8q iqm_native unpacked_1way
+47,01a215c4-02fc-764c-9157-0f83963c446e,v4.2_Stage2_W1,S2-W1-J15,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,8,16384,16384,0.3538,1.00,0.75,S2_quartet_8q qiskit_vf2_o3 unpacked_1way
+48,01a215c4-a69b-722f-825d-628ff454869e,v4.2_Stage2_W1,S2-W1-J16,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,4,2,4096,16384,0.4685,1.00,0.75,S2_quartet_8q qiskit_vf2_o3 packed_4way
+49,01a2165f-13a2-773e-8f06-e155b5b12747,v4.2_Stage2_W2,S2-W2-J09_upstream500,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,auxiliary,4,0,0,0,0.0000,0.00,0.00,Upstream Station Control 500 at 0.00 cr (0 shots)
+50,01a2165c-5bea-7502-8ac6-eca554539175,v4.2_Stage2_W2,S2-W2-J01,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,8,16384,16384,8.0517,12.00,9.00,S2_quartet_6q qiskit_vf2_o3 unpacked_1way
+51,01a2165c-b406-764c-a9d1-27558ca25b4e,v4.2_Stage2_W2,S2-W2-J02,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,4,2,4096,16384,1.2774,3.00,2.25,S2_quartet_6q qiskit_vf2_o3 packed_4way
+52,01a2165d-141e-77f2-af0c-dfd10b903fec,v4.2_Stage2_W2,S2-W2-J03,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,4,2,4096,16384,2.2073,4.00,3.00,S2_quartet_6q iqm_native packed_4way
+53,01a2165d-4683-751b-86e6-e55ff760e79e,v4.2_Stage2_W2,S2-W2-J04,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,8,16384,16384,6.3561,9.00,6.75,S2_quartet_6q iqm_native unpacked_1way
+54,01a2165d-b69e-70f9-8211-6e2d439c46d2,v4.2_Stage2_W2,S2-W2-J05,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,8,16384,16384,6.3689,9.00,6.75,S2_quartet_6q sabre_o3 unpacked_1way
+55,01a2165e-3d77-74dd-83bf-df07ad0a461a,v4.2_Stage2_W2,S2-W2-J06,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,4,2,4096,16384,6.7588,9.00,6.75,S2_quartet_6q sabre_o3 packed_4way
+56,01a2165e-8643-71dd-92d3-5df629b1a966,v4.2_Stage2_W2,S2-W2-J07,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,4,2,4096,16384,1.2485,3.00,2.25,S2_quartet_6q prometheus packed_4way
+57,01a2165e-d10b-777a-b568-544c6d298d8c,v4.2_Stage2_W2,S2-W2-J08,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,8,16384,16384,7.1293,10.00,7.50,S2_quartet_6q prometheus unpacked_1way
+58,01a21688-0fb5-7741-b084-8129dc09ea06,v4.2_Stage2_W2,S2-W2-J09,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,4,2,4096,16384,1.3718,2.00,1.50,S2_quartet_8q qiskit_vf2_o3 packed_4way
+59,01a21688-98f2-7737-a67c-c58936d802de,v4.2_Stage2_W2,S2-W2-J12,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,4,2,4096,16384,2.4035,3.00,2.25,S2_quartet_8q iqm_native packed_4way
+60,01a21688-d4f1-7508-b419-af0ea858c61e,v4.2_Stage2_W2,S2-W2-J13,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,4,2,4096,16384,2.4067,3.00,2.25,S2_quartet_8q sabre_o3 packed_4way
+61,01a21689-0efc-717e-b0b9-4b4a17e471cb,v4.2_Stage2_W2,S2-W2-J16,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,4,2,4096,16384,2.3835,3.00,2.25,S2_quartet_8q prometheus packed_4way
+62,01a212bd-912d-73fa-bd23-cee04adb407c,v4.2_Stage3_Sub1_Emerald_H2,S3-Sub1-Emerald-H2_prometheus_unpacked,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,20,40960,40960,0.5945,1.00,0.75,prometheus pack=1
+63,01a212cf-aea3-747b-8a3a-2ee24a472416,v4.2_Stage3_Sub1_Emerald_H2,S3-Sub1-Emerald-H2_prometheus_packed,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,5,4,8192,40960,3.3964,4.00,3.00,prometheus pack=5
+64,01a212cf-b39f-73cd-a5fc-cab15d65bd8d,v4.2_Stage3_Sub1_Emerald_H2,S3-Sub1-Emerald-H2_iqm_native_unpacked,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,20,40960,40960,16.9639,18.00,13.50,iqm_native pack=1
+65,01a212cf-b881-7374-828e-8a55328ce8d5,v4.2_Stage3_Sub1_Emerald_H2,S3-Sub1-Emerald-H2_sabre_o3_unpacked,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,20,40960,40960,16.7165,17.00,12.75,sabre_o3 pack=1
+66,01a2134b-6928-7646-b648-f1ae80081975,v4.2_Stage3_Sub2_Garnet_H2,S3-Sub2-Garnet-H2_prometheus_unpacked,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,20,40960,40960,17.5445,18.00,9.00,prometheus pack=1
+67,01a2134b-6f25-714c-bd2e-5021f84cdef2,v4.2_Stage3_Sub2_Garnet_H2,S3-Sub2-Garnet-H2_prometheus_packed,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,3,8,16384,40960,4.9226,5.00,2.50,prometheus pack=3
+68,01a2134b-76da-7722-92d6-cc46e1780211,v4.2_Stage3_Sub2_Garnet_H2,S3-Sub2-Garnet-H2_iqm_native_unpacked,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,20,40960,40960,12.5757,13.00,6.50,iqm_native pack=1
+69,01a2134b-7c27-751b-a6d4-300d685a03d3,v4.2_Stage3_Sub2_Garnet_H2,S3-Sub2-Garnet-H2_sabre_o3_unpacked,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,20,40960,40960,14.9436,16.00,8.00,sabre_o3 pack=1
+70,01a2136a-110f-71b7-8ed8-b750b48d9b5c,v4.2_Stage3_Sub3_Emerald_LiH,S3-Sub3-Emerald-LiH_sabre_o3_unpacked,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,26,53248,53248,10.5129,11.00,8.25,sabre_o3 pack=1
+71,01a2136a-1a61-7405-8eb6-c7fd442fce4c,v4.2_Stage3_Sub3_Emerald_LiH,S3-Sub3-Emerald-LiH_iqm_native_unpacked,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,26,53248,53248,21.7244,22.00,16.50,iqm_native pack=1
+72,01a2136a-22c8-73f2-afc3-4fcaa3cc1a30,v4.2_Stage3_Sub3_Emerald_LiH,S3-Sub3-Emerald-LiH_prometheus_packed,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,4,8,16384,53248,82.3465,83.00,62.25,prometheus pack=4
+73,01a2136a-2acf-7018-a8d6-e02d3f19ee03,v4.2_Stage3_Sub3_Emerald_LiH,S3-Sub3-Emerald-LiH_prometheus_unpacked,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,26,53248,53248,68.8374,70.00,52.50,prometheus pack=1
+74,01a21387-d0a5-737e-a2a5-eacbc5295248,v4.2_Stage4_Gate,S4-Gate-Emerald,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,10,5120,5120,0.4022,2.00,1.50,10-PUB ZZ+XX chip probe
+75,01a21393-bb9d-747e-bf84-21a208b8e921,v4.2_Stage4_Gate,S4-Gate-Garnet,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,10,5120,5120,6.7139,7.00,3.50,10-PUB ZZ+XX chip probe
+76,01a213c0-ea0a-75a0-8a1f-236f16bc9c18,v4.2_Stage4_W1,S4-B1_probe,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,10,5120,5120,0.7978,2.00,1.50,10-PUB ZZ+XX chip probe for W1_star_11q
+77,01a213c3-7191-75b0-b27b-68ddb33c5dbb,v4.2_Stage4_W1,S4-B1_prometheus_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,1.5728,2.00,1.50,W1_star_11q prometheus_published_cal
+78,01a213c7-475f-747e-af69-4808f6a7553d,v4.2_Stage4_W1,S4-B1_prometheus_fresh_probe,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,2.0414,3.00,2.25,W1_star_11q prometheus_fresh_probe
+79,01a213c7-7206-7434-81a6-57df7cf41e20,v4.2_Stage4_W1,S4-B1_iqm_native_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,1.2037,2.00,1.50,W1_star_11q iqm_native_published_cal
+80,01a213c7-b326-7128-b872-eb2c87503ac0,v4.2_Stage4_W1,S4-B1_sabre_o3_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,2.1015,3.00,2.25,W1_star_11q sabre_o3_published_cal
+81,01a213c8-0aa5-7508-9fe5-e04a3ed2287a,v4.2_Stage4_W1,S4-B3_probe,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,10,5120,5120,0.7146,1.00,0.75,10-PUB ZZ+XX chip probe for W3_qaoa_maxcut_12q
+82,01a213cd-df26-762c-a39d-0c10dd22c98c,v4.2_Stage4_W1,S4-B3_prometheus_fresh_probe,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,1.3998,2.00,1.50,W3_qaoa_maxcut_12q prometheus_fresh_probe
+83,01a213cf-3b47-7168-a7b3-05976ab4e9b6,v4.2_Stage4_W1,S4-B3_sabre_o3_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,1.5084,2.00,1.50,W3_qaoa_maxcut_12q sabre_o3_published_cal
+84,01a213cf-ad6b-766a-9100-44b986465c49,v4.2_Stage4_W1,S4-B3_prometheus_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,2.1202,3.00,2.25,W3_qaoa_maxcut_12q prometheus_published_cal
+85,01a213cf-d804-769a-af17-d55926c1efb3,v4.2_Stage4_W1,S4-B3_iqm_native_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,2.1403,3.00,2.25,W3_qaoa_maxcut_12q iqm_native_published_cal
+86,01a213d0-3113-762a-b940-29da7de8617f,v4.2_Stage4_W1,S4-B5_probe,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,10,5120,5120,1.9705,3.00,1.50,10-PUB ZZ+XX chip probe for W1_star_11q
+87,01a213d0-6f3f-74d9-ab25-26a88f8b277c,v4.2_Stage4_W1,S4-B5_prometheus_fresh_probe,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4023,2.00,1.00,W1_star_11q prometheus_fresh_probe
+88,01a213d0-988b-7732-af09-59f6a131265d,v4.2_Stage4_W1,S4-B5_sabre_o3_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4359,2.00,1.00,W1_star_11q sabre_o3_published_cal
+89,01a213d0-c2d5-76ad-b9fd-c9e934bd8ee2,v4.2_Stage4_W1,S4-B5_prometheus_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4493,2.00,1.00,W1_star_11q prometheus_published_cal
+90,01a213d0-eca8-7593-a484-3b6d99e98681,v4.2_Stage4_W1,S4-B5_iqm_native_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4403,2.00,1.00,W1_star_11q iqm_native_published_cal
+91,01a213d1-58aa-74c4-8fb1-af9790e289c4,v4.2_Stage4_W1,S4-B7_probe,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,10,5120,5120,1.9451,3.00,1.50,10-PUB ZZ+XX chip probe for W3_qaoa_maxcut_12q
+92,01a213d1-9446-72b3-83a3-949cc4976cea,v4.2_Stage4_W1,S4-B7_prometheus_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4727,2.00,1.00,W3_qaoa_maxcut_12q prometheus_published_cal
+93,01a213d1-c1b5-706f-b769-5d16dce9909a,v4.2_Stage4_W1,S4-B7_prometheus_fresh_probe,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4762,2.00,1.00,W3_qaoa_maxcut_12q prometheus_fresh_probe
+94,01a213d1-ec36-70ab-b12b-218628447c02,v4.2_Stage4_W1,S4-B7_iqm_native_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.5056,2.00,1.00,W3_qaoa_maxcut_12q iqm_native_published_cal
+95,01a213d2-170f-722f-a157-16efb4dfa955,v4.2_Stage4_W1,S4-B7_sabre_o3_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4979,2.00,1.00,W3_qaoa_maxcut_12q sabre_o3_published_cal
+96,01a213e8-d943-723a-9f8f-6fc696a20b63,v4.2_Stage4_W2,S4-B2_probe,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,10,5120,5120,0.2603,1.00,0.75,10-PUB ZZ+XX chip probe for W1_star_11q
+97,01a213eb-1913-7557-9e67-4ccae14c5081,v4.2_Stage4_W2,S4-B2_sabre_o3_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,0.9413,2.00,1.50,W1_star_11q sabre_o3_published_cal
+98,01a213ed-4556-764c-957c-b1ce4576ef50,v4.2_Stage4_W2,S4-B2_iqm_native_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,0.7668,1.00,0.75,W1_star_11q iqm_native_published_cal
+99,01a213f0-361c-7381-ada8-722f5e0c6065,v4.2_Stage4_W2,S4-B2_prometheus_fresh_probe,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,0.9640,2.00,1.50,W1_star_11q prometheus_fresh_probe
+100,01a213f3-0644-75c5-ad50-d408ec0bce87,v4.2_Stage4_W2,S4-B2_prometheus_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,0.7680,1.00,0.75,W1_star_11q prometheus_published_cal
+101,01a213f9-3f0e-732f-8e38-f5b5a7031e40,v4.2_Stage4_W2,S4-B4_probe,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,10,5120,5120,1.1854,2.00,1.50,10-PUB ZZ+XX chip probe for W3_qaoa_maxcut_12q
+102,01a2141a-2caf-7574-a743-3cef32fe970c,v4.2_Stage4_W2,S4-B4_iqm_native_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,0.7750,1.00,0.75,W3_qaoa_maxcut_12q iqm_native_published_cal
+103,01a21447-259a-75e1-a479-59584aff8520,v4.2_Stage4_W2,S4-B4_prometheus_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,8.2020,9.00,6.75,W3_qaoa_maxcut_12q prometheus_published_cal
+104,01a2144a-219c-7123-bf82-9b7a378908aa,v4.2_Stage4_W2,S4-B4_sabre_o3_published_cal,iqm_emerald,9ca1944d-aa8f-445f-be5d-faec1ca85d07,benchmark,1,2,4096,4096,5.9898,7.00,5.25,W3_qaoa_maxcut_12q sabre_o3_published_cal
+105,01a2146c-e717-73a9-a7b9-0875ca735e71,v4.2_Stage4_W2,S4-B6_probe,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,10,5120,5120,2.0444,3.00,1.50,10-PUB ZZ+XX chip probe for W1_star_11q
+106,01a2146d-2111-7477-874f-633b6ab7287a,v4.2_Stage4_W2,S4-B6_iqm_native_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4312,2.00,1.00,W1_star_11q iqm_native_published_cal
+107,01a2146d-4a87-709e-a63b-10829f14151f,v4.2_Stage4_W2,S4-B6_prometheus_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4136,2.00,1.00,W1_star_11q prometheus_published_cal
+108,01a2146d-73ea-7388-84c8-cfe0f8418b53,v4.2_Stage4_W2,S4-B6_sabre_o3_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4465,2.00,1.00,W1_star_11q sabre_o3_published_cal
+109,01a2146d-9ef6-751d-85ef-7182bf8db9bc,v4.2_Stage4_W2,S4-B6_prometheus_fresh_probe,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4343,2.00,1.00,W1_star_11q prometheus_fresh_probe
+110,01a2146e-0184-7034-91be-363278e217d9,v4.2_Stage4_W2,S4-B8_probe,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,10,5120,5120,1.9049,2.00,1.00,10-PUB ZZ+XX chip probe for W3_qaoa_maxcut_12q
+111,01a2146e-3d18-7772-8d83-f719043ed0c4,v4.2_Stage4_W2,S4-B8_sabre_o3_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.5114,2.00,1.00,W3_qaoa_maxcut_12q sabre_o3_published_cal
+112,01a2146e-674c-7744-80b7-d5ea916fea1d,v4.2_Stage4_W2,S4-B8_iqm_native_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4932,2.00,1.00,W3_qaoa_maxcut_12q iqm_native_published_cal
+113,01a2146e-91fd-7442-8d0a-e853ea54964b,v4.2_Stage4_W2,S4-B8_prometheus_fresh_probe,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4999,2.00,1.00,W3_qaoa_maxcut_12q prometheus_fresh_probe
+114,01a2146e-bc21-748a-bf7d-e3f000c88c73,v4.2_Stage4_W2,S4-B8_prometheus_published_cal,iqm_garnet,53c40be9-3720-467c-a056-ad56878d0bf4,benchmark,1,2,4096,4096,1.4600,2.00,1.00,W3_qaoa_maxcut_12q prometheus_published_cal
+115,01a217c4-85ca-74ed-802e-8e14a33c68a9,v4.2_Stage5,S5-J01,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,10.8830,12.00,9.00,prometheus (Block_1_Forward)
+116,01a217ce-c186-7181-9c56-e37d8d144b64,v4.2_Stage5,S5-J02,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,0.3743,1.00,0.75,sabre_o3 (Block_1_Forward)
+117,01a217d0-4085-70d1-8e5d-2a998773d354,v4.2_Stage5,S5-J03,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,1.7340,2.00,1.50,qiskit_vf2_o3 (Block_1_Forward)
+118,01a217d1-2575-758a-97d2-dea108bd5c41,v4.2_Stage5,S5-J04,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,2.7503,3.00,2.25,iqm_native (Block_1_Forward)
+119,01a217d1-6112-7280-a00a-eec20e8728b3,v4.2_Stage5,S5-J05,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,1.4620,3.00,2.25,cirq (Block_1_Forward)
+120,01a217d2-1aed-72fa-b90b-fa3d9c018858,v4.2_Stage5,S5-J06,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,0.1070,1.00,0.75,pyzx (Block_1_Forward); 6Q LiH PUB used Qiskit fallback due to pyzx 0.10.8 '-5.e-07' parser bug
+121,01a217d2-5647-76f6-b4f0-eac576322049,v4.2_Stage5,S5-J07,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,2.2893,3.00,2.25,tket (Block_1_Forward)
+122,01a217d2-7f77-739b-a599-8ced6019acf2,v4.2_Stage5,S5-J08,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,2.4583,3.00,2.25,bqskit (Block_1_Forward)
+123,01a217d2-a7b2-73d6-bcfc-ba5ef287e04b,v4.2_Stage5,S5-J09,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,2.1190,3.00,2.25,bqskit (Block_2_Reverse)
+124,01a217d2-d13c-70db-894d-119c20775b5b,v4.2_Stage5,S5-J10,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,2.1556,3.00,2.25,tket (Block_2_Reverse)
+125,01a217d2-fbf0-7426-be61-fcc4c3c57d68,v4.2_Stage5,S5-J11,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,2.7758,4.00,3.00,pyzx (Block_2_Reverse); 6Q LiH PUB used Qiskit fallback due to pyzx 0.10.8 '-5.e-07' parser bug
+126,01a217d3-2577-7605-948a-f9e63150df38,v4.2_Stage5,S5-J12,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,0.1447,1.00,0.75,cirq (Block_2_Reverse)
+127,01a217db-4c10-73dc-8832-b1fa5f17a03a,v4.2_Stage5,S5-J13,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,1.7740,2.00,1.50,iqm_native (Block_2_Reverse)
+128,01a217db-f8a6-73f1-b5a2-07af8ba6632c,v4.2_Stage5,S5-J14,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,1.7338,2.00,1.50,qiskit_vf2_o3 (Block_2_Reverse)
+129,01a217dc-3454-75e0-b612-2bb521beb82f,v4.2_Stage5,S5-J15,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,1.7614,2.00,1.50,sabre_o3 (Block_2_Reverse)
+130,01a217dc-9753-7754-b8d6-0fe19eabe9ef,v4.2_Stage5,S5-J16,iqm_emerald,d9148972-619d-4fe7-8b30-1dda7d522da7,benchmark,1,2,4096,4096,1.7143,3.00,2.25,prometheus (Block_2_Reverse)
+131,01a2180c-fd31-73b6-be23-a1bd0b3368c3,ext_v1.0_Garnet_Sweep,EXT-G-J01,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8453,3.00,1.50,F1_forward_qft_n06_i1 (ABDC)
+132,01a2180d-242a-71e4-aecf-e4e26844bdbf,ext_v1.0_Garnet_Sweep,EXT-G-J02,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.0229,4.00,2.00,F2_inverse_qft_n06_i1 (BCAD)
+133,01a2180d-48f8-77d1-ba59-7b859d4dfd8b,ext_v1.0_Garnet_Sweep,EXT-G-J03,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.5402,3.00,1.50,F3_dense_all_to_all_n06_i1 (CDBA)
+134,01a2180e-2697-76eb-ac9b-e722b08444e6,ext_v1.0_Garnet_Sweep,EXT-G-J04,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,4.9740,6.00,3.00,F4_star_hub_n06_i1 (DACB)
+135,01a2180f-11ee-77ad-b395-02401c37e414,ext_v1.0_Garnet_Sweep,EXT-G-J05,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7984,3.00,1.50,F5_chem_stateprep_n06_i1 (ABDC)
+136,01a2180f-3910-7050-ba71-bb31470b9aeb,ext_v1.0_Garnet_Sweep,EXT-G-J06,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.5586,3.00,1.50,F6_qaoa_maxcut_n06_i1 (BCAD)
+137,01a21810-18b1-74ea-9a6d-e08c30bb6d63,ext_v1.0_Garnet_Sweep,EXT-G-J07,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,5.1025,6.00,3.00,F7_nn_spin_chain_n06_i1 (CDBA)
+138,01a21811-06b3-7378-94f3-c697bee919ac,ext_v1.0_Garnet_Sweep,EXT-G-J08,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,5.1110,6.00,3.00,F1_forward_qft_n08_i1 (DACB)
+139,01a21811-f771-76c7-a12e-2f400cebffee,ext_v1.0_Garnet_Sweep,EXT-G-J09,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.6560,3.00,1.50,F2_inverse_qft_n08_i1 (ABDC)
+140,01a21812-1f2a-76be-8a23-00203c91de6a,ext_v1.0_Garnet_Sweep,EXT-G-J10,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7230,3.00,1.50,F3_dense_all_to_all_n08_i1 (BCAD)
+141,01a21812-4618-7756-af26-2a9ee0640cfb,ext_v1.0_Garnet_Sweep,EXT-G-J11,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8968,4.00,2.00,F4_star_hub_n08_i1 (CDBA)
+142,01a21812-6aed-7539-bdb1-e8b292885458,ext_v1.0_Garnet_Sweep,EXT-G-J12,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.0227,4.00,2.00,F5_chem_stateprep_n08_i1 (DACB)
+143,01a21812-92f0-7290-b51e-27a459f0513e,ext_v1.0_Garnet_Sweep,EXT-G-J13,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9392,4.00,2.00,F6_qaoa_maxcut_n08_i1 (ABDC)
+144,01a21812-b9d2-72c5-88da-7fc7a220b0fa,ext_v1.0_Garnet_Sweep,EXT-G-J14,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8483,3.00,1.50,F7_nn_spin_chain_n08_i1 (BCAD)
+145,01a21812-e465-7419-8d3a-0f59ea3df0ae,ext_v1.0_Garnet_Sweep,EXT-G-J15,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9310,4.00,2.00,F1_forward_qft_n11_i1 (CDBA)
+146,01a21813-17d0-70cf-8e00-afa0d0f72574,ext_v1.0_Garnet_Sweep,EXT-G-J16,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8913,4.00,2.00,F2_inverse_qft_n11_i1 (DACB)
+147,01a21813-47ca-7786-bf39-b4416cc6471d,ext_v1.0_Garnet_Sweep,EXT-G-J17,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.5736,3.00,1.50,F3_dense_all_to_all_n11_i1 (ABDC)
+148,01a21813-7842-739a-ba47-22f20db00022,ext_v1.0_Garnet_Sweep,EXT-G-J18,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8387,3.00,1.50,F4_star_hub_n11_i1 (BCAD)
+149,01a21813-a04e-7067-8211-bead4b0d823b,ext_v1.0_Garnet_Sweep,EXT-G-J19,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9176,4.00,2.00,F5_chem_stateprep_n11_i1 (CDBA)
+150,01a21813-cb77-7500-ae1f-7adb7b7598de,ext_v1.0_Garnet_Sweep,EXT-G-J20,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8271,4.00,2.00,F6_qaoa_maxcut_n11_i1 (DACB)
+151,01a21813-fa14-73a7-852d-6e9c865acef9,ext_v1.0_Garnet_Sweep,EXT-G-J21,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.0248,4.00,2.00,F7_nn_spin_chain_n11_i1 (ABDC)
+152,01a21814-250a-714d-afe6-04731caf11f9,ext_v1.0_Garnet_Sweep,EXT-G-J22,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8163,3.00,1.50,F1_forward_qft_n07_i1 (BCAD)
+153,01a21814-4b5b-72c1-8dd6-048062904a03,ext_v1.0_Garnet_Sweep,EXT-G-J23,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9053,4.00,2.00,F2_inverse_qft_n07_i1 (CDBA)
+154,01a21814-72b4-76a4-afa6-51c03403d014,ext_v1.0_Garnet_Sweep,EXT-G-J24,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9191,4.00,2.00,F3_dense_all_to_all_n07_i1 (DACB)
+155,01a21814-992e-77de-9359-bd0879d06024,ext_v1.0_Garnet_Sweep,EXT-G-J25,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8210,3.00,1.50,F4_star_hub_n07_i1 (ABDC)
+156,01a21814-c097-709b-be54-4f64fc9ede9e,ext_v1.0_Garnet_Sweep,EXT-G-J26,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9261,4.00,2.00,F5_chem_stateprep_n07_i1 (BCAD)
+157,01a21814-e7d0-7289-aa52-49f255374328,ext_v1.0_Garnet_Sweep,EXT-G-J27,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.1542,4.00,2.00,F6_qaoa_maxcut_n07_i1 (CDBA)
+158,01a21815-0da4-73b0-8c72-c56cf766643d,ext_v1.0_Garnet_Sweep,EXT-G-J28,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8798,3.00,1.50,F7_nn_spin_chain_n07_i1 (DACB)
+159,01a21815-351e-7255-ba97-e070cea65f71,ext_v1.0_Garnet_Sweep,EXT-G-J29,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9594,4.00,2.00,F1_forward_qft_n09_i1 (ABDC)
+160,01a21815-6117-7727-8695-85c4c5c0a8df,ext_v1.0_Garnet_Sweep,EXT-G-J30,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8783,4.00,2.00,F2_inverse_qft_n09_i1 (BCAD)
+161,01a21815-8a48-7413-b745-57e83e383010,ext_v1.0_Garnet_Sweep,EXT-G-J31,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8534,4.00,2.00,F3_dense_all_to_all_n09_i1 (CDBA)
+162,01a21815-b41e-718c-9cff-a71fc5e1956c,ext_v1.0_Garnet_Sweep,EXT-G-J32,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7946,3.00,1.50,F4_star_hub_n09_i1 (DACB)
+163,01a21815-dac1-71e4-98ea-eebb92bfa598,ext_v1.0_Garnet_Sweep,EXT-G-J33,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7999,3.00,1.50,F5_chem_stateprep_n09_i1 (ABDC)
+164,01a21816-0127-7238-9fe3-12860f270dd3,ext_v1.0_Garnet_Sweep,EXT-G-J34,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8156,3.00,1.50,F6_qaoa_maxcut_n09_i1 (BCAD)
+165,01a21816-2b25-70db-8706-36ecff139d43,ext_v1.0_Garnet_Sweep,EXT-G-J35,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7928,3.00,1.50,F7_nn_spin_chain_n09_i1 (CDBA)
+166,01a21816-550c-7504-90d4-0f85335c73e5,ext_v1.0_Garnet_Sweep,EXT-G-J36,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8458,4.00,2.00,F1_forward_qft_n10_i1 (DACB)
+167,01a21816-9401-735a-a728-38943b449ebb,ext_v1.0_Garnet_Sweep,EXT-G-J37,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8637,4.00,2.00,F2_inverse_qft_n10_i1 (ABDC)
+168,01a21816-df2b-764a-ae25-cda5297fcdc6,ext_v1.0_Garnet_Sweep,EXT-G-J38,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.5934,3.00,1.50,F3_dense_all_to_all_n10_i1 (BCAD)
+169,01a2181a-fdd1-72dc-aea3-8bbf2ab34b88,ext_v1.0_Garnet_Sweep,EXT-G-J39,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.0178,3.00,1.50,F4_star_hub_n10_i1 (CDBA)
+170,01a2181b-5325-70c5-9713-9f11b7a752fe,ext_v1.0_Garnet_Sweep,EXT-G-J40,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7407,3.00,1.50,F5_chem_stateprep_n10_i1 (DACB)
+171,01a2181b-b926-7236-9d2d-7818e6c230de,ext_v1.0_Garnet_Sweep,EXT-G-J41,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7462,3.00,1.50,F6_qaoa_maxcut_n10_i1 (ABDC)
+172,01a2181c-085b-742f-85bf-732cfb4d1a70,ext_v1.0_Garnet_Sweep,EXT-G-J42,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.1197,4.00,2.00,F7_nn_spin_chain_n10_i1 (BCAD)
+173,01a2181c-4465-7309-95c5-462ce787c73b,ext_v1.0_Garnet_Sweep,EXT-G-J43,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.2232,3.00,1.50,F1_forward_qft_n06_i2 (CDBA)
+174,01a2181c-7a9a-7325-b9ce-b20f2cc74158,ext_v1.0_Garnet_Sweep,EXT-G-J44,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,5.8552,6.00,3.00,F2_inverse_qft_n06_i2 (DACB)
+175,01a2181c-ce84-74ba-a92e-2611e36b25dd,ext_v1.0_Garnet_Sweep,EXT-G-J45,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7105,3.00,1.50,F3_dense_all_to_all_n06_i2 (ABDC)
+176,01a2181d-0273-75fe-a8ab-26cbee2e1c5c,ext_v1.0_Garnet_Sweep,EXT-G-J46,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9920,4.00,2.00,F4_star_hub_n06_i2 (BCAD)
+177,01a2181d-2487-745a-8f48-0a6f8b2e92fa,ext_v1.0_Garnet_Sweep,EXT-G-J47,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.5656,3.00,1.50,F5_chem_stateprep_n06_i2 (CDBA)
+178,01a2181d-4a35-72b9-aa14-0a3c5cee60e4,ext_v1.0_Garnet_Sweep,EXT-G-J48,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.5572,3.00,1.50,F6_qaoa_maxcut_n06_i2 (DACB)
+179,01a2181d-6cce-706c-b757-30736c5bc37b,ext_v1.0_Garnet_Sweep,EXT-G-J49,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8473,3.00,1.50,F7_nn_spin_chain_n06_i2 (ABDC)
+180,01a2181d-919d-7431-b938-afe2dc36c8ea,ext_v1.0_Garnet_Sweep,EXT-G-J50,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.6701,3.00,1.50,F1_forward_qft_n08_i2 (BCAD)
+181,01a2181d-b7bd-7115-9f63-33a50a942769,ext_v1.0_Garnet_Sweep,EXT-G-J51,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.0207,4.00,2.00,F2_inverse_qft_n08_i2 (CDBA)
+182,01a2181d-dc93-7452-a05f-83abcb1b7742,ext_v1.0_Garnet_Sweep,EXT-G-J52,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.6399,3.00,1.50,F3_dense_all_to_all_n08_i2 (DACB)
+183,01a2181e-00c1-7788-a885-fb828e3563c2,ext_v1.0_Garnet_Sweep,EXT-G-J53,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9073,3.00,1.50,F4_star_hub_n08_i2 (ABDC)
+184,01a2181e-23cb-7541-ac0f-5b81928ecbc7,ext_v1.0_Garnet_Sweep,EXT-G-J54,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.0385,4.00,2.00,F5_chem_stateprep_n08_i2 (BCAD)
+185,01a2181e-4814-7650-9ac5-60404bfdd076,ext_v1.0_Garnet_Sweep,EXT-G-J55,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8493,3.00,1.50,F6_qaoa_maxcut_n08_i2 (CDBA)
+186,01a2181e-6c72-7635-88b4-fbb34b0b53cf,ext_v1.0_Garnet_Sweep,EXT-G-J56,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8385,3.00,1.50,F7_nn_spin_chain_n08_i2 (DACB)
+187,01a2181e-9817-773e-bfc3-51e621a6d7d2,ext_v1.0_Garnet_Sweep,EXT-G-J57,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9743,4.00,2.00,F1_forward_qft_n11_i2 (ABDC)
+188,01a2181e-c695-7558-ad24-756013f93a09,ext_v1.0_Garnet_Sweep,EXT-G-J58,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.6731,3.00,1.50,F2_inverse_qft_n11_i2 (BCAD)
+189,01a2181e-f751-717f-8429-5c6d3463311e,ext_v1.0_Garnet_Sweep,EXT-G-J59,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9305,4.00,2.00,F3_dense_all_to_all_n11_i2 (CDBA)
+190,01a2181f-2307-74da-a060-4c4c43753093,ext_v1.0_Garnet_Sweep,EXT-G-J60,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8096,3.00,1.50,F4_star_hub_n11_i2 (DACB)
+191,01a2181f-4862-71e9-974c-f659cb4989fc,ext_v1.0_Garnet_Sweep,EXT-G-J61,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.6373,3.00,1.50,F5_chem_stateprep_n11_i2 (ABDC)
+192,01a2181f-728e-73c2-845c-d351b45b726c,ext_v1.0_Garnet_Sweep,EXT-G-J62,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9561,4.00,2.00,F6_qaoa_maxcut_n11_i2 (BCAD)
+193,01a2181f-a1b8-75b6-99e7-b0987db50362,ext_v1.0_Garnet_Sweep,EXT-G-J63,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.9032,4.00,2.00,F7_nn_spin_chain_n11_i2 (CDBA)
+194,01a2181f-d1a5-757a-88d4-0f9a84bf2a93,ext_v1.0_Garnet_Sweep,EXT-G-J64,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7066,3.00,1.50,F1_forward_qft_n07_i2 (DACB)
+195,01a21822-443f-7064-b56f-3eb53f486943,ext_v1.0_Garnet_Sweep,EXT-G-J65,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.1249,4.00,2.00,F2_inverse_qft_n07_i2 (ABDC)
+196,01a21822-684e-71ae-b05a-717e36382fe1,ext_v1.0_Garnet_Sweep,EXT-G-J66,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,4.8045,5.00,2.50,F3_dense_all_to_all_n07_i2 (BCAD)
+197,01a21824-e92a-7701-8e4a-f9299e4ab406,ext_v1.0_Garnet_Sweep,EXT-G-J67,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.3999,4.00,2.00,F4_star_hub_n07_i2 (CDBA)
+198,01a21825-10d6-7599-a26f-a3d3cbb2e48e,ext_v1.0_Garnet_Sweep,EXT-G-J68,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,4.7615,5.00,2.50,F5_chem_stateprep_n07_i2 (DACB)
+199,01a21827-833b-76eb-b876-5d1f78fb4bb2,ext_v1.0_Garnet_Sweep,EXT-G-J69,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7411,3.00,1.50,F6_qaoa_maxcut_n07_i2 (ABDC)
+200,01a21827-a6a9-77ee-a078-e3e7d5e36a6a,ext_v1.0_Garnet_Sweep,EXT-G-J70,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7056,3.00,1.50,F7_nn_spin_chain_n07_i2 (BCAD)
+201,01a2182a-453e-7057-9180-2a1813e26af7,ext_v1.0_Garnet_Sweep,EXT-G-J71,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7785,3.00,1.50,F1_forward_qft_n09_i2 (CDBA)
+202,01a2182a-b897-7181-8291-b7834f870f6f,ext_v1.0_Garnet_Sweep,EXT-G-J72,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7680,3.00,1.50,F2_inverse_qft_n09_i2 (DACB)
+203,01a2182d-2c61-74e1-97e7-e233dbb3fb4d,ext_v1.0_Garnet_Sweep,EXT-G-J73,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7649,3.00,1.50,F3_dense_all_to_all_n09_i2 (ABDC)
+204,01a2182d-804b-758e-bf49-75a470e59df2,ext_v1.0_Garnet_Sweep,EXT-G-J74,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8814,3.00,1.50,F4_star_hub_n09_i2 (BCAD)
+205,01a21830-39dc-76da-a997-09302d3f8774,ext_v1.0_Garnet_Sweep,EXT-G-J75,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7903,3.00,1.50,F5_chem_stateprep_n09_i2 (CDBA)
+206,01a21830-8caa-7324-9f40-d40e3fee2308,ext_v1.0_Garnet_Sweep,EXT-G-J76,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.7285,3.00,1.50,F6_qaoa_maxcut_n09_i2 (DACB)
+207,01a21833-2adf-7068-9bea-dd91fdc59560,ext_v1.0_Garnet_Sweep,EXT-G-J77,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,3.4177,4.00,2.00,F7_nn_spin_chain_n09_i2 (ABDC)
+208,01a21833-7225-77bb-a615-963ec92b9543,ext_v1.0_Garnet_Sweep,EXT-G-J78,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.5954,3.00,1.50,F1_forward_qft_n10_i2 (BCAD)
+209,01a21837-7ec7-7580-a375-0e6e12602ce1,ext_v1.0_Garnet_Sweep,EXT-G-J79,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.8419,4.00,2.00,F2_inverse_qft_n10_i2 (CDBA)
+210,01a21837-aab3-7120-94ea-c1405e5119ac,ext_v1.0_Garnet_Sweep,EXT-G-J80,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,7.5910,8.00,4.00,F3_dense_all_to_all_n10_i2 (DACB)
+211,01a21838-a618-7508-84e7-e6729d506d98,ext_v1.0_Garnet_Sweep,EXT-G-J81,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.5276,3.00,1.50,F4_star_hub_n10_i2 (ABDC)
+212,01a21838-e913-7038-be86-761812a60f4c,ext_v1.0_Garnet_Sweep,EXT-G-J82,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.6664,3.00,1.50,F5_chem_stateprep_n10_i2 (BCAD)
+213,01a21839-2f1f-7533-9c4f-6f4d0ed8c31d,ext_v1.0_Garnet_Sweep,EXT-G-J83,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.5562,3.00,1.50,F6_qaoa_maxcut_n10_i2 (CDBA)
+214,01a21839-757e-7427-84d0-c368399145df,ext_v1.0_Garnet_Sweep,EXT-G-J84,iqm_garnet,f8703198-7860-41f4-99d5-50c9e15aea42,benchmark,1,4,8192,8192,2.5164,3.00,1.50,F7_nn_spin_chain_n10_i2 (DACB)
